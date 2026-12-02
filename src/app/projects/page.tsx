@@ -108,6 +108,22 @@ const projects: Project[] = [
     liveDemo: 'https://uk-inkind.vercel.app/',
   },
 
+      {
+    title: 'EvFlow AI',
+    category: 'Mobile',
+    description:
+      'An AI-powered mobile application built to streamline workflows, smart automation, and intelligent assistance with a sleek, responsive mobile-first user experience..',
+    tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
+    images: [
+      'https://placehold.co/900x560/101624/F0C7FF?text=EvFlow+AI',
+      'https://placehold.co/900x560/12201b/34D399?text=Smart+Automation',
+      'https://placehold.co/900x560/111827/C93CFF?text=Intelligent+Assistance',
+    ],
+    orientation: 'mobile',
+    github: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
+    liveDemo: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
+  },
+
   {
     title: 'Korean Vision',
     category: 'Mobile',
@@ -137,6 +153,21 @@ const projects: Project[] = [
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/proteinbar',
     liveDemo: 'https://proteinbar.vercel.app/',
+  },
+  {
+    title: 'AH Auto Trading',
+    category: 'Web',
+    description:
+      'A bilingual (EN/AR) web platform for a direct damaged car buyer and auto trading business in Saudi Arabia, featuring instant WhatsApp lead generation, service area showcases, and responsive design.',
+    tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
+    images: [
+      'https://placehold.co/520x900/111827/C93CFF?text=AH+Auto+Trading',
+      'https://placehold.co/520x900/171022/F0C7FF?text=AH+Auto+Trading',
+      'https://placehold.co/520x900/101624/34D399?text=AH+Auto+Trading',
+    ],
+    orientation: 'desktop',
+    github: 'https://github.com/SabbirHossainEvan/AH_Auto_Trading',
+    liveDemo: 'https://www.scraptashlyah.com/',
   },
   {
     title: 'Direct Reinigen Dashboard',
@@ -229,6 +260,7 @@ const projects: Project[] = [
     github: 'https://github.com/SabbirHossainEvan/MovieFlex',
     liveDemo: 'https://github.com/SabbirHossainEvan/MovieFlex',
   },
+
 ]
 
 export default function ProjectsPage() {
