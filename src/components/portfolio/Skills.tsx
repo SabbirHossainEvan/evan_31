@@ -145,7 +145,7 @@ export default function Skills() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.5, delay: index * 0.12 }}
-                whileHover={{ y: -8, scale: 1.015, boxShadow: '0 18px 45px rgba(183, 61, 230, 0.2)' }}
+                whileHover={{ y: -8, scale: 1.015, boxShadow: '0 18px 45px rgba(0, 200, 216, 0.2)' }}
                 whileTap={{ scale: 0.99 }}
                 className="relative min-h-[290px] overflow-hidden rounded-xl border border-[#008A98]/70 bg-[linear-gradient(145deg,rgba(8,42,47,0.74),rgba(13,19,22,0.9)_62%)] px-6 py-6 shadow-[0_10px_35px_rgba(0,200,216,0.09)]"
               >
@@ -178,8 +178,8 @@ export default function Skills() {
           initial={{ opacity: 0, y: 24 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.4 }}
-          whileHover={{ y: -5, boxShadow: '0 20px 55px rgba(124, 42, 160, 0.2)' }}
-          className="mt-8 overflow-hidden rounded-xl border border-white/[0.07] bg-[linear-gradient(135deg,rgba(44,22,54,0.7),rgba(17,16,23,0.92)_55%)] p-6 shadow-[0_14px_45px_rgba(0,0,0,0.18)] sm:p-8"
+          whileHover={{ y: -5, boxShadow: '0 20px 55px rgba(0, 200, 216, 0.2)' }}
+          className="mt-8 overflow-hidden rounded-xl border border-white/[0.07] bg-[linear-gradient(135deg,rgba(8,42,47,0.7),rgba(17,16,23,0.92)_55%)] p-6 shadow-[0_14px_45px_rgba(0,0,0,0.18)] sm:p-8"
         >
           <div className="grid gap-8 lg:grid-cols-[0.95fr_1.25fr]">
             <div className="min-w-0">
