@@ -86,7 +86,7 @@ function TechRow({ technology, delay = 0 }: { technology: Technology; delay?: nu
       whileHover={{ x: 6 }}
       className="flex min-w-0 items-center gap-3 text-sm text-slate-200 sm:text-base"
     >
-      <Icon className={`h-5 w-5 shrink-0 ${technology.accent ?? 'text-purple-300'}`} strokeWidth={2.3} />
+      <Icon className={`h-5 w-5 shrink-0 ${technology.accent ?? 'text-cyan-300'}`} strokeWidth={2.3} />
       <span className="min-w-0 flex-1 truncate">{technology.name}</span>
       <span className="shrink-0 rounded bg-black/40 px-2.5 py-1.5 text-[11px] font-medium text-slate-300 sm:text-xs">
         {technology.status}
@@ -100,7 +100,7 @@ function ChartFrame({ children, label, value }: { children: React.ReactNode; lab
     <div className="min-w-0 flex-1 rounded-xl border border-white/[0.06] bg-[#101016]/75 p-4">
       <div className="mb-3.5 flex items-center justify-between gap-2 text-xs text-slate-400 sm:text-sm">
         <span className="flex items-center gap-2.5 font-semibold text-slate-200">
-          <ChartNoAxesCombined className="h-5 w-5 text-purple-300" />
+          <ChartNoAxesCombined className="h-5 w-5 text-cyan-300" />
           {label}
         </span>
         <span className="truncate">{value}</span>
@@ -116,7 +116,7 @@ export default function Skills() {
 
   return (
     <section id="skills" className="relative overflow-hidden bg-[#0d0d12] py-2 md:py-0">
-      <div className="absolute left-1/2  -translate-x-1/2 rounded-full bg-purple-600/[0.035] blur-[140px]" />
+      <div className="absolute left-1/2  -translate-x-1/2 rounded-full bg-cyan-600/[0.035] blur-[140px]" />
 
       <div ref={ref} className="relative mx-auto max-w-[1250px] px-4 sm:px-8 lg:px-12">
         <motion.div
@@ -126,7 +126,7 @@ export default function Skills() {
           className="mb-14 text-center md:mb-16"
         >
           <h2 className="text-4xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
-            Technologies I <span className="text-[#c93cff]">| Master</span>
+            Technologies I <span className="text-[#00C8D8]">| Master</span>
           </h2>
           <p className="mx-auto mt-5 max-w-3xl text-sm leading-relaxed text-slate-400 sm:text-base">
             Specializing in mobile-first development with a strong foundation in modern web technologies.
@@ -147,15 +147,15 @@ export default function Skills() {
                 transition={{ duration: 0.5, delay: index * 0.12 }}
                 whileHover={{ y: -8, scale: 1.015, boxShadow: '0 18px 45px rgba(183, 61, 230, 0.2)' }}
                 whileTap={{ scale: 0.99 }}
-                className="relative min-h-[290px] overflow-hidden rounded-xl border border-[#9e43c7]/70 bg-[linear-gradient(145deg,rgba(57,25,70,0.74),rgba(18,16,25,0.9)_62%)] px-6 py-6 shadow-[0_10px_35px_rgba(155,43,196,0.09)]"
+                className="relative min-h-[290px] overflow-hidden rounded-xl border border-[#008A98]/70 bg-[linear-gradient(145deg,rgba(8,42,47,0.74),rgba(13,19,22,0.9)_62%)] px-6 py-6 shadow-[0_10px_35px_rgba(0,200,216,0.09)]"
               >
                 <motion.div
                   animate={{ opacity: [0.35, 0.9, 0.35] }}
                   transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut', delay: index * 0.35 }}
-                  className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#d77cff] to-transparent"
+                  className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#62E7EF] to-transparent"
                 />
                 <div className="mb-5 flex items-start gap-3">
-                  <GroupIcon className="mt-0.5 h-6 w-6 shrink-0 text-[#d2a0e8]" strokeWidth={1.8} />
+                  <GroupIcon className="mt-0.5 h-6 w-6 shrink-0 text-[#93EDF1]" strokeWidth={1.8} />
                   <h3 className="max-w-[250px] text-base font-bold leading-[1.2] text-white sm:text-lg">{group.title}</h3>
                 </div>
                 <div className="space-y-3">
@@ -164,8 +164,8 @@ export default function Skills() {
                   ))}
                 </div>
                 {group.footer && (
-                  <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-purple-300/15 bg-black/20 px-3 py-1.5 text-xs text-slate-500">
-                    <Check className="h-4 w-4 text-purple-300" />
+                  <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-cyan-300/15 bg-black/20 px-3 py-1.5 text-xs text-slate-500">
+                    <Check className="h-4 w-4 text-cyan-300" />
                     {group.footer}
                   </div>
                 )}
@@ -183,7 +183,7 @@ export default function Skills() {
         >
           <div className="grid gap-8 lg:grid-cols-[0.95fr_1.25fr]">
             <div className="min-w-0">
-              <div className="mb-4 inline-flex items-center gap-2.5 rounded-full bg-purple-500/10 px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-purple-200">
+              <div className="mb-4 inline-flex items-center gap-2.5 rounded-full bg-cyan-500/10 px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-cyan-200">
                 <Trophy className="h-5 w-5" />
                 Competitive Programming
               </div>
@@ -203,7 +203,7 @@ export default function Skills() {
                       initial={{ height: 0 }}
                       animate={isInView ? { height: `${height}%` } : { height: 0 }}
                       transition={{ duration: 0.75, delay: 0.55 + index * 0.04 }}
-                      className="min-w-0 flex-1 rounded-t-sm bg-gradient-to-t from-[#8d5b3a] via-[#dba74b] to-[#ffe09a]"
+                      className="min-w-0 flex-1 rounded-t-sm bg-gradient-to-t from-[#006B76] via-[#00C8D8] to-[#A5F3F7]"
                     />
                   ))}
                 </div>
@@ -213,12 +213,12 @@ export default function Skills() {
                   <svg viewBox="0 0 180 76" className="absolute inset-0 h-full w-full" preserveAspectRatio="none" aria-label="Codeforces rating trend">
                     <defs>
                       <linearGradient id="ratingFill" x1="0" x2="0" y1="0" y2="1">
-                        <stop offset="0" stopColor="#d3c09a" stopOpacity="0.35" />
-                        <stop offset="1" stopColor="#d3c09a" stopOpacity="0.02" />
+                        <stop offset="0" stopColor="#00C8D8" stopOpacity="0.35" />
+                        <stop offset="1" stopColor="#00C8D8" stopOpacity="0.02" />
                       </linearGradient>
                     </defs>
                     <path d={`M0 72 ${codeforcesPoints.map((point, index) => `L${(index / (codeforcesPoints.length - 1)) * 180} ${76 - point * 0.7}`).join(' ')} L180 76 L0 76 Z`} fill="url(#ratingFill)" />
-                    <polyline points={codeforcesPoints.map((point, index) => `${(index / (codeforcesPoints.length - 1)) * 180},${76 - point * 0.7}`).join(' ')} fill="none" stroke="#d7cda9" strokeWidth="1.4" />
+                    <polyline points={codeforcesPoints.map((point, index) => `${(index / (codeforcesPoints.length - 1)) * 180},${76 - point * 0.7}`).join(' ')} fill="none" stroke="#40DFE9" strokeWidth="1.4" />
                   </svg>
                 </div>
               </ChartFrame>
@@ -226,17 +226,17 @@ export default function Skills() {
           </div>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            <motion.div whileHover={{ y: -4, borderColor: 'rgba(201, 60, 255, 0.28)' }} className="rounded-xl border border-white/[0.06] bg-[#111017]/80 p-5">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-white"><Trophy className="h-5 w-5 text-purple-300" /> Competitive Programming</div>
-              <div className="mt-4 flex items-end gap-8"><strong className="text-lg text-[#d99aff]">High Rank</strong><strong className="text-lg text-[#d99aff]">300+</strong></div>
+            <motion.div whileHover={{ y: -4, borderColor: 'rgba(0, 200, 216, 0.28)' }} className="rounded-xl border border-white/[0.06] bg-[#111017]/80 p-5">
+              <div className="flex items-center gap-2.5 text-xs font-semibold text-white"><Trophy className="h-5 w-5 text-cyan-300" /> Competitive Programming</div>
+              <div className="mt-4 flex items-end gap-8"><strong className="text-lg text-[#62E7EF]">High Rank</strong><strong className="text-lg text-[#62E7EF]">300+</strong></div>
               <div className="mt-1.5 flex gap-12 text-[11px] text-slate-500"><span>Global Rank</span><span>Contest Rating</span></div>
             </motion.div>
-            <motion.div whileHover={{ y: -4, borderColor: 'rgba(201, 60, 255, 0.28)' }} className="rounded-xl border border-white/[0.06] bg-[#111017]/80 p-5">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-white"><Braces className="h-5 w-5 text-purple-300" /> DSA &amp; Algorithmic Patterns</div>
+            <motion.div whileHover={{ y: -4, borderColor: 'rgba(0, 200, 216, 0.28)' }} className="rounded-xl border border-white/[0.06] bg-[#111017]/80 p-5">
+              <div className="flex items-center gap-2.5 text-xs font-semibold text-white"><Braces className="h-5 w-5 text-cyan-300" /> DSA &amp; Algorithmic Patterns</div>
               <div className="mt-5 flex flex-wrap gap-2"><span className="stat-pill">Categories</span><span className="stat-pill">Categories</span><span className="stat-pill">Patterns</span></div>
             </motion.div>
-            <motion.div whileHover={{ y: -4, borderColor: 'rgba(201, 60, 255, 0.28)' }} className="rounded-xl border border-white/[0.06] bg-[#111017]/80 p-5">
-              <div className="flex items-center gap-2.5 text-xs font-semibold text-white"><Settings2 className="h-5 w-5 text-purple-300" /> System Design &amp; Optimization</div>
+            <motion.div whileHover={{ y: -4, borderColor: 'rgba(0, 200, 216, 0.28)' }} className="rounded-xl border border-white/[0.06] bg-[#111017]/80 p-5">
+              <div className="flex items-center gap-2.5 text-xs font-semibold text-white"><Settings2 className="h-5 w-5 text-cyan-300" /> System Design &amp; Optimization</div>
               <div className="mt-5 flex flex-wrap gap-2"><span className="stat-pill">Concepts</span><span className="stat-pill">Concepts</span><span className="stat-pill">Content &amp; Toastion</span></div>
             </motion.div>
           </div>

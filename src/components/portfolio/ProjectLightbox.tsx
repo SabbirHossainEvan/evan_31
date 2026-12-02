@@ -92,7 +92,7 @@ export default function ProjectLightbox({
           aria-label={`${project.title} project preview`}
         >
           <div className="absolute left-4 top-5 z-10 sm:left-8 md:left-12 lg:left-20">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#9EA2FF]">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#40DFE9]">
               {project.category}
             </p>
             <h2 className="mt-2 max-w-[220px] text-xl font-bold text-white sm:max-w-sm sm:text-2xl">
@@ -192,7 +192,7 @@ export default function ProjectLightbox({
                   }}
                   className={`h-14 w-24 shrink-0 overflow-hidden rounded-lg border bg-white/5 transition ${
                     activeImageIndex === index
-                      ? 'border-[#8B7CFF] ring-2 ring-[#8B7CFF]/70'
+                      ? 'border-[#00C8D8] ring-2 ring-[#00C8D8]/70'
                       : 'border-white/10 opacity-60 hover:opacity-100'
                   }`}
                   aria-label={`Open preview ${index + 1}`}

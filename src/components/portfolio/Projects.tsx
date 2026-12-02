@@ -36,9 +36,9 @@ const projects: Project[] = [
       'A fintech and digital payments platform providing secure money transfers, bill payments, and financial management tools with a focus on mobile-first user experience.',
     tags: ['JavaScript', 'React', 'Fintech'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=KomTaka.com',
-      'https://placehold.co/900x560/111827/C93CFF?text=Wallet',
-      'https://placehold.co/900x560/15111f/60A5FA?text=Transactions',
+      'https://placehold.co/900x560/101624/A5F3F7?text=KomTaka.com',
+      'https://placehold.co/900x560/111827/00C8D8?text=Wallet',
+      'https://placehold.co/900x560/11191B/60A5FA?text=Transactions',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/KomTaka.com',
@@ -51,9 +51,9 @@ const projects: Project[] = [
       'A feature-rich e-commerce platform offering a seamless online shopping experience. Includes product catalog browsing, smart search and filtering, secure payment gateway integration, wishlist, order tracking, and dynamic cart management.',
     tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=LinkooTo',
+      'https://placehold.co/900x560/101624/A5F3F7?text=LinkooTo',
       'https://placehold.co/900x560/12201b/34D399?text=Products',
-      'https://placehold.co/900x560/111827/C93CFF?text=Checkout',
+      'https://placehold.co/900x560/111827/00C8D8?text=Checkout',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/linkooTo',
@@ -66,9 +66,9 @@ const projects: Project[] = [
       'A healthcare and telemedicine web application providing secure patient-doctor communication, appointment scheduling, and medical records management with an intuitive interface.',
     tags: ['JavaScript', 'React', 'REST APIs'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=MediTrust+Dashboard',
+      'https://placehold.co/900x560/101624/A5F3F7?text=MediTrust+Dashboard',
       'https://placehold.co/900x560/12201b/34D399?text=Appointments',
-      'https://placehold.co/900x560/111827/C93CFF?text=Patient+Records',
+      'https://placehold.co/900x560/111827/00C8D8?text=Patient+Records',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/mediTrust',
@@ -81,9 +81,9 @@ const projects: Project[] = [
       'A mobile companion app for the Direct Reinigen platform, empowering field staff and customers with real-time booking management, job status updates, location tracking, and instant service notifications.',
     tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=Direct+Reinigen+App',
+      'https://placehold.co/900x560/101624/A5F3F7?text=Direct+Reinigen+App',
       'https://placehold.co/900x560/12201b/34D399?text=Booking+Management',
-      'https://placehold.co/900x560/111827/C93CFF?text=Job+Status',
+      'https://placehold.co/900x560/111827/00C8D8?text=Job+Status',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/direct-reinigen',
@@ -96,9 +96,9 @@ const projects: Project[] = [
       'An accessible, evidence-based digital EMDR therapy platform designed to support mental health recovery. Features guided video instructions, interactive AI-assisted support, and structured progress tracking with full GDPR compliance.',
     tags: ['JavaScript', 'React', 'Node.js'],
     images: [
-      'https://placehold.co/900x560/111827/D946EF?text=UK+INKIND',
-      'https://placehold.co/900x560/101624/F0C7FF?text=Therapy+Session',
-      'https://placehold.co/900x560/15111f/C93CFF?text=Progress+Tracking',
+      'https://placehold.co/900x560/111827/40DFE9?text=UK+INKIND',
+      'https://placehold.co/900x560/101624/A5F3F7?text=Therapy+Session',
+      'https://placehold.co/900x560/11191B/00C8D8?text=Progress+Tracking',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/car-doctor',
@@ -111,8 +111,8 @@ const projects: Project[] = [
       'An AI-powered Korean beauty and skincare recommendation app. Features personalized product suggestions, skin analysis, and an interactive beauty routine builder.',
     tags: ['TypeScript', 'React Native', 'AI Integration'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'mobile',
@@ -153,7 +153,7 @@ export default function Projects() {
       id="projects"
       className="relative overflow-hidden border-y border-white/5 bg-[#0D0D12] py-20 md:py-28"
     >
-      <div className="absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#C93CFF]/10 blur-[140px]" />
+      <div className="absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#00C8D8]/10 blur-[140px]" />
       <div className="cyber-grid absolute inset-0 opacity-30" />
 
       <div ref={ref} className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -163,7 +163,7 @@ export default function Projects() {
           transition={{ duration: 0.6 }}
           className="mb-10 max-w-3xl md:mb-12"
         >
-          <span className="mb-4 block text-sm font-semibold uppercase tracking-widest text-[#C93CFF]">
+          <span className="mb-4 block text-sm font-semibold uppercase tracking-widest text-[#00C8D8]">
             Projects
           </span>
           <h2 className="text-4xl font-black tracking-tight text-white sm:text-5xl md:text-6xl">
@@ -196,7 +196,7 @@ export default function Projects() {
                 {activeCategory === category && (
                   <motion.span
                     layoutId="landingProjectCategory"
-                    className="absolute bottom-0 left-0 h-0.5 w-full rounded-full bg-[#C93CFF]"
+                    className="absolute bottom-0 left-0 h-0.5 w-full rounded-full bg-[#00C8D8]"
                   />
                 )}
               </button>
@@ -212,10 +212,10 @@ export default function Projects() {
               initial={{ opacity: 0, y: 24 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.45, delay: 0.1 + index * 0.06 }}
-              className="group grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025] shadow-2xl shadow-black/20 transition hover:border-[#C93CFF]/25 md:grid-cols-[0.86fr_1.14fr]"
+              className="group grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025] shadow-2xl shadow-black/20 transition hover:border-[#00C8D8]/25 md:grid-cols-[0.86fr_1.14fr]"
             >
               <div className="relative min-h-[300px] overflow-hidden bg-[#11111a] md:min-h-[340px]">
-                <div className="absolute inset-0 bg-gradient-to-br from-[#C93CFF]/10 via-transparent to-[#F0C7FF]/10" />
+                <div className="absolute inset-0 bg-gradient-to-br from-[#00C8D8]/10 via-transparent to-[#A5F3F7]/10" />
                 <div className="absolute inset-0 flex items-center justify-center p-6 sm:p-8">
                   <button
                     type="button"
@@ -237,7 +237,7 @@ export default function Projects() {
               </div>
 
               <div className="flex min-h-[300px] flex-col p-6 sm:p-7 md:min-h-[340px]">
-                <div className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#C93CFF]">
+                <div className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#00C8D8]">
                   {project.orientation === 'mobile' ? (
                     <Smartphone size={15} />
                   ) : (
@@ -269,7 +269,7 @@ export default function Projects() {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-gray-200 transition hover:border-[#C93CFF]/30 hover:text-white"
+                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-gray-200 transition hover:border-[#00C8D8]/30 hover:text-white"
                   >
                     <Github size={17} />
                     Code
@@ -278,7 +278,7 @@ export default function Projects() {
                     href={project.liveDemo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-[#C93CFF]/25 bg-[#C93CFF]/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#C93CFF]/20"
+                    className="inline-flex items-center gap-2 rounded-xl border border-[#00C8D8]/25 bg-[#00C8D8]/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#00C8D8]/20"
                   >
                     <ExternalLink size={17} />
                     Preview
@@ -297,7 +297,7 @@ export default function Projects() {
         >
           <a
             href="/projects"
-            className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-gray-200 transition hover:border-[#C93CFF]/30 hover:bg-white/10 hover:text-white"
+            className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-gray-200 transition hover:border-[#00C8D8]/30 hover:bg-white/10 hover:text-white"
           >
             View all projects
             <ArrowRight size={17} />
