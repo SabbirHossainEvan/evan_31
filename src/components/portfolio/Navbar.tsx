@@ -2,7 +2,7 @@
 
 import { useCallback, useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X } from 'lucide-react'
+import { Download, Menu, X } from 'lucide-react'
 import { usePathname, useRouter } from 'next/navigation'
 
 const navLinks = [
@@ -123,13 +123,13 @@ export default function Navbar() {
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[#006B76] via-[#00C8D8] to-[#A5F3F7] group-hover:w-full transition-all duration-300" />
             </motion.a>
 
-            <div className="hidden md:flex items-center gap-1">
+            <div className="hidden md:flex items-center gap-0 lg:gap-1">
               {navLinks.map((link) => (
                 <motion.a
                   key={link.name}
                   href={link.href}
                   onClick={(e) => { e.preventDefault(); scrollToSection(link.href) }}
-                  className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 ${
+                  className={`relative px-2 py-2 text-xs font-medium rounded-full transition-colors duration-300 lg:px-3 lg:text-sm ${
                     (link.href === '/projects' && pathname === '/projects') ||
                     (pathname === '/' && link.href.startsWith('#') && activeSection === link.href.substring(1))
                       ? 'text-[#00C8D8]'
@@ -149,6 +149,16 @@ export default function Navbar() {
                   )}
                 </motion.a>
               ))}
+              <motion.a
+                href="/md_sabbir_hossain_evan_resume.pdf"
+                download="Md-Sabbir-Hossain-Evan-Resume.pdf"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="ml-2 inline-flex shrink-0 items-center gap-2 rounded-md border border-[#00C8D8]/50 bg-[#00C8D8] px-3 py-2 text-xs font-bold text-[#07191B] shadow-[0_0_18px_rgba(0,200,216,0.16)] transition-colors hover:bg-[#40DFE9] lg:px-4 lg:text-sm"
+              >
+                <Download size={15} aria-hidden="true" />
+                Download my Resume
+              </motion.a>
             </div>
 
             <motion.button
@@ -201,6 +211,18 @@ export default function Navbar() {
                     {link.name}
                   </motion.a>
                 ))}
+                <motion.a
+                  href="/md_sabbir_hossain_evan_resume.pdf"
+                  download="Md-Sabbir-Hossain-Evan-Resume.pdf"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: navLinks.length * 0.05 }}
+                  className="mt-2 inline-flex items-center justify-center gap-2 rounded-lg border border-[#00C8D8]/50 bg-[#00C8D8] px-4 py-3 text-sm font-bold text-[#07191B] transition-colors hover:bg-[#40DFE9]"
+                >
+                  <Download size={16} aria-hidden="true" />
+                  Download my Resume
+                </motion.a>
               </div>
             </motion.div>
           </motion.div>
