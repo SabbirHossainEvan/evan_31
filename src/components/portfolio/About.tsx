@@ -87,7 +87,7 @@ export default function About() {
               <div className="grid grid-cols-3 gap-4 md:gap-6 pt-4 md:pt-6">
                 {[
                   { value: '3+', label: 'Years Exp.' },
-                  { value: '25+', label: 'Projects' },
+                  { value: '50+', label: 'Projects' },
                   { value: '1160+', label: 'Contributions' },
                 ].map((stat) => (
                   <div key={stat.label} className="text-center md:text-left">
