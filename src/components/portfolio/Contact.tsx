@@ -203,13 +203,15 @@ export default function Contact() {
               transition={{ duration: 0.5, delay: 0.6 }}
               className="pt-2 md:pt-4"
             >
-              <motion.button
+              <motion.a
+                href="/md_sabbir_hossain_evan_resume.pdf"
+                download="Md-Sabbir-Hossain-Evan-Resume.pdf"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#006B76]/10 to-[#00C8D8]/10 border border-[#00C8D8]/20 text-[#00C8D8] font-semibold text-sm hover:from-[#0097A5]/20 hover:to-[#00C8D8]/20 transition-all"
+                className="flex w-full items-center justify-center rounded-xl border border-[#00C8D8]/20 bg-gradient-to-r from-[#006B76]/10 to-[#00C8D8]/10 py-3.5 text-sm font-semibold text-[#00C8D8] transition-all hover:from-[#0097A5]/20 hover:to-[#00C8D8]/20"
               >
                 Download Resume
-              </motion.button>
+              </motion.a>
             </motion.div>
           </motion.div>
 
