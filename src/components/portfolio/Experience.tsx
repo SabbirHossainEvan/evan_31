@@ -18,7 +18,7 @@ const experiences: ExperienceItem[] = [
   {
     company: 'Sparktech Agency',
     role: 'Junior Software Developer',
-    duration: 'Dec 2025 - Present',
+    duration: 'Dec 2025 - May 2026',
     location: 'Dhaka, Bangladesh',
     description: 'Developing and maintaining both web and mobile applications with a focus on building features, writing clean and efficient code, solving technical issues, and improving overall user experience.',
     highlights: [
@@ -26,12 +26,12 @@ const experiences: ExperienceItem[] = [
       'Clean Code & Performance Optimization',
       'Cross-functional Team Collaboration',
     ],
-    isCurrent: true,
+    isCurrent: false,
   },
   {
     company: 'Nexgen Innovators',
     role: 'Frontend Developer',
-    duration: 'Feb 2024 - Dec 2025',
+    duration: 'Oct 2024 - Nov 2025',
     location: 'Dhaka, Bangladesh',
     description: 'Built responsive, user-friendly web applications using React, Next.js, and Tailwind CSS. Implemented Firebase Authentication, optimized UI performance, developed reusable components, and collaborated with cross-functional teams.',
     highlights: [
@@ -44,7 +44,7 @@ const experiences: ExperienceItem[] = [
   {
     company: 'CodeNext IT',
     role: 'Frontend Developer Intern',
-    duration: 'Oct 2022 - Nov 2023',
+    duration: 'Mar 2023 - Dec 2023',
     location: 'Pabna, Rajshahi, Bangladesh',
     description: 'Gained practical experience in developing and optimizing responsive user interfaces. Leveraged React, JavaScript, HTML5, and CSS3 to implement high-fidelity designs and ensure cross-browser compatibility.',
     highlights: [
