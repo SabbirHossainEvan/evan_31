@@ -61,6 +61,38 @@ const projects: Project[] = [
     liveDemo: 'https://github.com/SabbirHossainEvan/linkooTo',
   },
   {
+    title: 'Heroes For All',
+    category: 'Web',
+    description:
+      'A modern non-profit and NGO web platform designed to showcase social initiatives, streamline volunteer engagement, and support community-driven humanitarian campaigns.',
+    tags: ['JavaScript', 'React', 'REST APIs'],
+    images: [
+      'https://placehold.co/900x560/101624/F0C7FF?text=Heroes+For+All',
+      'https://placehold.co/900x560/12201b/34D399?text=Appointments',
+      'https://placehold.co/900x560/111827/C93CFF?text=Patient+Records',
+    ],
+    orientation: 'desktop',
+    github: 'https://github.com/SabbirHossainEvan/heroes_for_all',
+    liveDemo: 'https://heroes-for-all.vercel.app/',
+  },
+
+    {
+    title: 'EvFlow AI',
+    category: 'Mobile',
+    description:
+      'An AI-powered mobile application built to streamline workflows, smart automation, and intelligent assistance with a sleek, responsive mobile-first user experience..',
+    tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
+    images: [
+      'https://placehold.co/900x560/101624/F0C7FF?text=EvFlow+AI',
+      'https://placehold.co/900x560/12201b/34D399?text=Smart+Automation',
+      'https://placehold.co/900x560/111827/C93CFF?text=Intelligent+Assistance',
+    ],
+    orientation: 'mobile',
+    github: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
+    liveDemo: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
+  },
+
+  {
     title: 'MediTrust',
     category: 'Web',
     description:
@@ -106,22 +138,6 @@ const projects: Project[] = [
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/car-doctor',
     liveDemo: 'https://uk-inkind.vercel.app/',
-  },
-
-      {
-    title: 'EvFlow AI',
-    category: 'Mobile',
-    description:
-      'An AI-powered mobile application built to streamline workflows, smart automation, and intelligent assistance with a sleek, responsive mobile-first user experience..',
-    tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
-    images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=EvFlow+AI',
-      'https://placehold.co/900x560/12201b/34D399?text=Smart+Automation',
-      'https://placehold.co/900x560/111827/C93CFF?text=Intelligent+Assistance',
-    ],
-    orientation: 'mobile',
-    github: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
-    liveDemo: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
   },
 
   {
