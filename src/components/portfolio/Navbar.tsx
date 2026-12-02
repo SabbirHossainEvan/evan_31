@@ -161,14 +161,30 @@ export default function Navbar() {
               </motion.a>
             </div>
 
-            <motion.button
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 rounded-lg text-gray-400 hover:text-[#00C8D8] hover:bg-[#00C8D8]/10 transition-colors"
-            >
-              {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </motion.button>
+            <div className="flex items-center gap-2 md:hidden">
+              <motion.a
+                href="/md_sabbir_hossain_evan_resume.pdf"
+                download="Md-Sabbir-Hossain-Evan-Resume.pdf"
+                aria-label="Download my resume"
+                title="Download my resume"
+                whileHover={{ scale: 1.06 }}
+                whileTap={{ scale: 0.94 }}
+                className="inline-flex size-10 items-center justify-center rounded-lg border border-[#00C8D8]/35 bg-[#00C8D8]/10 text-[#00C8D8] transition-colors hover:bg-[#00C8D8]/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8D8]"
+              >
+                <Download size={19} aria-hidden="true" />
+              </motion.a>
+              <motion.button
+                type="button"
+                aria-label={isMobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                aria-expanded={isMobileMenuOpen}
+                whileHover={{ scale: 1.06 }}
+                whileTap={{ scale: 0.94 }}
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                className="inline-flex size-10 items-center justify-center rounded-lg text-gray-300 transition-colors hover:bg-white/5 hover:text-[#00C8D8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8D8]"
+              >
+                {isMobileMenuOpen ? <X size={23} /> : <Menu size={23} />}
+              </motion.button>
+            </div>
           </div>
         </div>
       </motion.nav>
