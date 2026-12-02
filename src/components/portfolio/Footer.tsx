@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { Github, Linkedin, Heart, ArrowUp, Facebook, Instagram } from 'lucide-react'
+import BrandMark from './BrandMark'
 
 function XIcon({ size = 18 }: { size?: number }) {
   return (
@@ -40,10 +41,8 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             {/* Logo & tagline */}
             <div className="text-center md:text-left">
-              <a href="#home" onClick={(e) => { e.preventDefault(); scrollToTop() }} className="inline-block">
-                <span className="text-xl md:text-2xl font-bold bg-gradient-to-r from-[#006B76] via-[#00C8D8] to-[#A5F3F7] bg-clip-text text-transparent">
-                  &lt;Evan /&gt;
-                </span>
+              <a href="#home" onClick={(e) => { e.preventDefault(); scrollToTop() }} aria-label="Evan home" className="inline-block rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8D8]">
+                <BrandMark className="text-xl md:text-2xl" />
               </a>
               <p className="text-gray-500 text-xs md:text-sm mt-2">
                 Mobile App Developer & Web Developer

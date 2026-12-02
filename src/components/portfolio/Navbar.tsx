@@ -4,6 +4,7 @@ import { useCallback, useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Download, Menu, X } from 'lucide-react'
 import { usePathname, useRouter } from 'next/navigation'
+import BrandMark from './BrandMark'
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -113,14 +114,12 @@ export default function Navbar() {
             <motion.a
               href="#home"
               onClick={(e) => { e.preventDefault(); scrollToSection('#home') }}
-              className="relative group"
+              aria-label="Evan home"
+              className="group rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00C8D8]"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <span className="text-xl md:text-2xl font-bold bg-gradient-to-r from-[#006B76] via-[#00C8D8] to-[#A5F3F7] bg-clip-text text-transparent">
-                &lt;Evan /&gt;
-              </span>
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[#006B76] via-[#00C8D8] to-[#A5F3F7] group-hover:w-full transition-all duration-300" />
+              <BrandMark className="text-lg sm:text-xl md:text-2xl" />
             </motion.a>
 
             <div className="hidden md:flex items-center gap-0 lg:gap-1">
