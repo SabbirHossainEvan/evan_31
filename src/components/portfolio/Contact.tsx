@@ -110,7 +110,7 @@ export default function Contact() {
       icon: Instagram,
       label: 'Instagram',
       value: '@sabbirhossainevan',
-      href: 'https://www.instagram.com/sabbirhossainevan',
+      href: 'https://www.instagram.com/evan.x404/',
     },
     {
       icon: WhatsAppIcon,
