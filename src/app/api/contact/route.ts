@@ -84,7 +84,7 @@ export async function POST(request: NextRequest) {
       subject: `New Contact Form Message from ${name}`,
       html: `
         <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #0a0a0a; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,0.06);">
-          <div style="background: linear-gradient(135deg, #34d399, #14b8a6, #22d3ee); padding: 24px 32px;">
+          <div style="background: linear-gradient(135deg, #00C8D8, #0097A5, #40DFE9); padding: 24px 32px;">
             <h2 style="margin: 0; color: #000; font-size: 20px; font-weight: 700;">New Portfolio Message</h2>
           </div>
           <div style="padding: 32px;">
@@ -95,7 +95,7 @@ export async function POST(request: NextRequest) {
             <div style="margin-bottom: 24px;">
               <p style="color: #6b7280; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 4px 0;">Email</p>
               <p style="margin: 0;">
-                <a href="mailto:${safeEmail}" style="color: #34d399; font-size: 16px; text-decoration: none;">${safeEmail}</a>
+                <a href="mailto:${safeEmail}" style="color: #00C8D8; font-size: 16px; text-decoration: none;">${safeEmail}</a>
               </p>
             </div>
             <div style="margin-bottom: 0;">
@@ -119,7 +119,7 @@ export async function POST(request: NextRequest) {
       subject: `Thanks for reaching out, ${name}!`,
       html: `
         <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #0a0a0a; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,0.06);">
-          <div style="background: linear-gradient(135deg, #34d399, #14b8a6, #22d3ee); padding: 24px 32px;">
+          <div style="background: linear-gradient(135deg, #00C8D8, #0097A5, #40DFE9); padding: 24px 32px;">
             <h2 style="margin: 0; color: #000; font-size: 20px; font-weight: 700;">Message Received!</h2>
           </div>
           <div style="padding: 32px;">
@@ -133,7 +133,7 @@ export async function POST(request: NextRequest) {
               I typically respond within 24-48 hours. If your inquiry is urgent, feel free to reach me directly at:
             </p>
             <p style="margin: 0 0 16px 0;">
-              <a href="mailto:evansabbir31@gmail.com" style="color: #34d399; font-size: 14px; text-decoration: none;">evansabbir31@gmail.com</a>
+              <a href="mailto:evansabbir31@gmail.com" style="color: #00C8D8; font-size: 14px; text-decoration: none;">evansabbir31@gmail.com</a>
             </p>
             <p style="color: #d1d5db; font-size: 14px; line-height: 1.7; margin: 0;">
               Best regards,<br/>

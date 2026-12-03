@@ -36,9 +36,9 @@ const projects: Project[] = [
       'A fintech and digital payments platform providing secure money transfers, bill payments, and financial management tools with a focus on mobile-first user experience.',
     tags: ['JavaScript', 'React', 'Fintech'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=KomTaka.com',
-      'https://placehold.co/900x560/111827/C93CFF?text=Wallet',
-      'https://placehold.co/900x560/15111f/60A5FA?text=Transactions',
+      'https://placehold.co/900x560/101624/A5F3F7?text=KomTaka.com',
+      'https://placehold.co/900x560/111827/00C8D8?text=Wallet',
+      'https://placehold.co/900x560/11191B/60A5FA?text=Transactions',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/KomTaka.com',
@@ -52,14 +52,46 @@ const projects: Project[] = [
       'A feature-rich e-commerce platform offering a seamless online shopping experience. Includes product catalog browsing, smart search & filtering, secure payment gateway integration, wishlist, order tracking, and dynamic cart management.',
     tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=LinkooTo',
+      'https://placehold.co/900x560/101624/A5F3F7?text=LinkooTo',
       'https://placehold.co/900x560/12201b/34D399?text=Products',
-      'https://placehold.co/900x560/111827/C93CFF?text=Checkout',
+      'https://placehold.co/900x560/111827/00C8D8?text=Checkout',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/linkooTo',
     liveDemo: 'https://github.com/SabbirHossainEvan/linkooTo',
   },
+  {
+    title: 'Heroes For All',
+    category: 'Web',
+    description:
+      'A modern non-profit and NGO web platform designed to showcase social initiatives, streamline volunteer engagement, and support community-driven humanitarian campaigns.',
+    tags: ['JavaScript', 'React', 'REST APIs'],
+    images: [
+      'https://placehold.co/900x560/101624/A5F3F7?text=Heroes+For+All',
+      'https://placehold.co/900x560/12201b/34D399?text=Appointments',
+      'https://placehold.co/900x560/111827/00C8D8?text=Patient+Records',
+    ],
+    orientation: 'desktop',
+    github: 'https://github.com/SabbirHossainEvan/heroes_for_all',
+    liveDemo: 'https://heroes-for-all.vercel.app/',
+  },
+
+    {
+    title: 'EvFlow AI',
+    category: 'Mobile',
+    description:
+      'An AI-powered mobile application built to streamline workflows, smart automation, and intelligent assistance with a sleek, responsive mobile-first user experience..',
+    tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
+    images: [
+      'https://placehold.co/900x560/101624/A5F3F7?text=EvFlow+AI',
+      'https://placehold.co/900x560/12201b/34D399?text=Smart+Automation',
+      'https://placehold.co/900x560/111827/00C8D8?text=Intelligent+Assistance',
+    ],
+    orientation: 'mobile',
+    github: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
+    liveDemo: 'https://github.com/SabbirHossainEvan/EvFlow_Ai',
+  },
+
   {
     title: 'MediTrust',
     category: 'Web',
@@ -67,9 +99,9 @@ const projects: Project[] = [
       'A healthcare and telemedicine web application providing secure patient-doctor communication, appointment scheduling, and medical records management with an intuitive interface.',
     tags: ['JavaScript', 'React', 'REST APIs'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=MediTrust+Dashboard',
+      'https://placehold.co/900x560/101624/A5F3F7?text=MediTrust+Dashboard',
       'https://placehold.co/900x560/12201b/34D399?text=Appointments',
-      'https://placehold.co/900x560/111827/C93CFF?text=Patient+Records',
+      'https://placehold.co/900x560/111827/00C8D8?text=Patient+Records',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/mediTrust',
@@ -83,9 +115,9 @@ const projects: Project[] = [
       'A mobile companion app for the Direct Reinigen platform, empowering field staff and customers with real-time booking management, job status updates, location tracking, and instant service notifications.',
     tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=Direct+Reinigen+App',
+      'https://placehold.co/900x560/101624/A5F3F7?text=Direct+Reinigen+App',
       'https://placehold.co/900x560/12201b/34D399?text=Booking+Management',
-      'https://placehold.co/900x560/111827/C93CFF?text=Job+Status',
+      'https://placehold.co/900x560/111827/00C8D8?text=Job+Status',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/direct-reinigen',
@@ -99,9 +131,9 @@ const projects: Project[] = [
       'An accessible, evidence-based digital EMDR therapy platform designed to support mental health recovery. Features guided video instructions, interactive AI-assisted support, and structured progress tracking with full GDPR compliance',
     tags: ['JavaScript', 'React', 'Node.js'],
     images: [
-      'https://placehold.co/900x560/111827/D946EF?text=Car+Doctor',
-      'https://placehold.co/900x560/101624/F0C7FF?text=Service+Booking',
-      'https://placehold.co/900x560/15111f/C93CFF?text=Mechanic+Profile',
+      'https://placehold.co/900x560/111827/40DFE9?text=Car+Doctor',
+      'https://placehold.co/900x560/101624/A5F3F7?text=Service+Booking',
+      'https://placehold.co/900x560/11191B/00C8D8?text=Mechanic+Profile',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/car-doctor',
@@ -115,8 +147,8 @@ const projects: Project[] = [
       'An AI-powered Korean beauty and skincare recommendation app. Features personalized product suggestions, skin analysis, and an interactive beauty routine builder.',
     tags: ['TypeScript', 'React Native', 'AI Integration'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'mobile',
@@ -130,13 +162,28 @@ const projects: Project[] = [
       'A modern Web application for a healthy food restaurant and meal prep platform[cite: 2]. Features online meal plans, location details, menu showcases, and full dynamic content management via an admin dashboard[cite: 2].',
     tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'desktop',
     github: 'https://github.com/SabbirHossainEvan/proteinbar',
     liveDemo: 'https://proteinbar.vercel.app/',
+  },
+  {
+    title: 'AH Auto Trading',
+    category: 'Web',
+    description:
+      'A bilingual (EN/AR) web platform for a direct damaged car buyer and auto trading business in Saudi Arabia, featuring instant WhatsApp lead generation, service area showcases, and responsive design.',
+    tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
+    images: [
+      'https://placehold.co/520x900/111827/00C8D8?text=AH+Auto+Trading',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=AH+Auto+Trading',
+      'https://placehold.co/520x900/101624/34D399?text=AH+Auto+Trading',
+    ],
+    orientation: 'desktop',
+    github: 'https://github.com/SabbirHossainEvan/AH_Auto_Trading',
+    liveDemo: 'https://www.scraptashlyah.com/',
   },
   {
     title: 'Direct Reinigen Dashboard',
@@ -145,8 +192,8 @@ const projects: Project[] = [
       'An administrative portal and management dashboard for a cleaning service platform. Features secure authentication, role-based access control, booking management, and real-time operational overview.',
     tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'desktop',
@@ -160,8 +207,8 @@ const projects: Project[] = [
       'A modern, responsive business website designed for London & Essex service operations. Features sleek visual layouts, service showcases, contact inquiries, and interactive UI components optimized for desktop and mobile users.',
     tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'desktop',
@@ -175,8 +222,8 @@ const projects: Project[] = [
       'An intuitive administrative management dashboard for London Essex operations. Features real-time analytics, user and service management, data visualization, and role-based access control built for seamless workflow optimization.',
     tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'desktop',
@@ -190,8 +237,8 @@ const projects: Project[] = [
       'A modern, interactive administrative dashboard providing comprehensive data management, real-time analytics, dynamic table views, and user control features designed for effortless operational monitoring.',
     tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'desktop',
@@ -205,8 +252,8 @@ const projects: Project[] = [
       'A modern digital notary platform enabling secure, online document notarization, identity verification, and real-time remote notary sessions with seamless digital signatures',
     tags: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Prisma', 'MongoDB', 'Node.js'],
     images: [
-      'https://placehold.co/520x900/111827/C93CFF?text=Korean+Vision',
-      'https://placehold.co/520x900/171022/F0C7FF?text=Skin+Analysis',
+      'https://placehold.co/520x900/111827/00C8D8?text=Korean+Vision',
+      'https://placehold.co/520x900/101A1C/A5F3F7?text=Skin+Analysis',
       'https://placehold.co/520x900/101624/34D399?text=Routine+Builder',
     ],
     orientation: 'desktop',
@@ -221,14 +268,15 @@ const projects: Project[] = [
       'A feature-rich movie streaming application providing users with a vast library of films and TV shows. Includes personalised recommendations, a powerful search engine, watchlists, high-definition playback, offline viewing, and user reviews.',
     tags: ['React Native', 'Redux', 'REST APIs', 'Firebase', 'Stripe', 'Node.js', 'MongoDB', 'Express.js'],
     images: [
-      'https://placehold.co/900x560/101624/F0C7FF?text=MovieFlix',
+      'https://placehold.co/900x560/101624/A5F3F7?text=MovieFlix',
       'https://placehold.co/900x560/12201b/34D399?text=Watchlists',
-      'https://placehold.co/900x560/111827/C93CFF?text=User+Reviews',
+      'https://placehold.co/900x560/111827/00C8D8?text=User+Reviews',
     ],
     orientation: 'mobile',
     github: 'https://github.com/SabbirHossainEvan/MovieFlex',
     liveDemo: 'https://github.com/SabbirHossainEvan/MovieFlex',
   },
+
 ]
 
 export default function ProjectsPage() {
@@ -260,7 +308,7 @@ export default function ProjectsPage() {
     <main className="min-h-screen bg-[#0D0D12] text-white">
       <Navbar />
       <section className="relative overflow-hidden border-b border-white/5">
-        <div className="absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#C93CFF]/10 blur-[140px]" />
+        <div className="absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#00C8D8]/10 blur-[140px]" />
         <div className="cyber-grid absolute inset-0 opacity-40" />
 
         <div className="relative mx-auto max-w-7xl px-4 pb-12 pt-24 sm:px-6 md:pb-16 md:pt-28 lg:px-8">
@@ -302,7 +350,7 @@ export default function ProjectsPage() {
                 {activeCategory === category && (
                   <motion.span
                     layoutId="projectCategory"
-                    className="absolute bottom-0 left-0 h-0.5 w-full rounded-full bg-[#C93CFF]"
+                    className="absolute bottom-0 left-0 h-0.5 w-full rounded-full bg-[#00C8D8]"
                   />
                 )}
               </button>
@@ -318,10 +366,10 @@ export default function ProjectsPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: index * 0.04 }}
-              className="group grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025] shadow-2xl shadow-black/20 transition hover:border-[#C93CFF]/25 md:grid-cols-[0.86fr_1.14fr]"
+              className="group grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025] shadow-2xl shadow-black/20 transition hover:border-[#00C8D8]/25 md:grid-cols-[0.86fr_1.14fr]"
             >
               <div className="relative min-h-[340px] overflow-hidden bg-[#11111a]">
-                <div className="absolute inset-0 bg-gradient-to-br from-[#C93CFF]/10 via-transparent to-[#F0C7FF]/10" />
+                <div className="absolute inset-0 bg-gradient-to-br from-[#00C8D8]/10 via-transparent to-[#A5F3F7]/10" />
                 <div className="absolute inset-0 flex items-center justify-center p-8">
                   <button
                     type="button"
@@ -343,7 +391,7 @@ export default function ProjectsPage() {
               </div>
 
               <div className="flex min-h-[340px] flex-col p-6 sm:p-7">
-                <div className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#C93CFF]">
+                <div className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#00C8D8]">
                   {project.orientation === 'mobile' ? (
                     <Smartphone size={15} />
                   ) : (
@@ -375,7 +423,7 @@ export default function ProjectsPage() {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-gray-200 transition hover:border-[#C93CFF]/30 hover:text-white"
+                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-gray-200 transition hover:border-[#00C8D8]/30 hover:text-white"
                   >
                     <Github size={17} />
                     Code
@@ -384,7 +432,7 @@ export default function ProjectsPage() {
                     href={project.liveDemo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-[#C93CFF]/25 bg-[#C93CFF]/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#C93CFF]/20"
+                    className="inline-flex items-center gap-2 rounded-xl border border-[#00C8D8]/25 bg-[#00C8D8]/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#00C8D8]/20"
                   >
                     <ExternalLink size={17} />
                     Preview
